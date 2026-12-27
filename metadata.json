@@ -1,0 +1,6 @@
+{
+  "name": "QueryGuard AI",
+  "description": "광운인공지능고등학교 코딩파티 제출용 하이브리드 SQL 인젝션 보안 진단 및 게임형 방어 시뮬레이터 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
